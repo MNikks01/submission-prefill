@@ -2,6 +2,8 @@
 
 Indian insurance brokers get submissions as emails from customers and relationship managers: a few lines of text, an RC copy, last year's policy, a proposal form. Staff then re-key the same details into every insurer's quote portal. This service reads each submission once, into one set of fields, and shows each value next to the line it came from. A person corrects and approves it, and the service produces the values for every insurer's quote form, named and formatted the way that form expects.
 
+![submission-prefill demo](docs/demo.gif)
+
 It covers the two lines brokers place most: private car motor and SME fire.
 
 ## Features
